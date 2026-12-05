@@ -14,7 +14,7 @@ quiz = [
             "D": "Listening actively and reflecting back to fully understand what the client needs and wants.",
         },
         "answer": "B",
-        "explanation": "Coaches must disclose to clients any compensation or benefit they receive for referring them to third parties. Source: ICF Code of Ethics, Standard 12.",
+        "explanation": "Coaches must disclose to clients any compensation or benefit they receive for referring them to third parties. Source: ICF Code of Ethics, Standard 12; ICF Code of Ethics interpretive statements.",
     },
     {
         "question": "What is the primary purpose of maintaining client confidentiality in coaching?",
@@ -179,7 +179,7 @@ quiz = [
             "D": "Disclose the bias to the client and let them decide whether to continue.",
         },
         "answer": "C",
-        "explanation": "Coaches reflect on their own biases and manage them so they can coach openly and fairly. Source: ICF Code of Ethics, Standard 25; Core Competencies 2.3 and 2.4.",
+        "explanation": "Coaches reflect on their own biases and manage them so they can coach openly and fairly. Source: ICF Code of Ethics, Standard 25; Core Competencies 2.3 and 2.4; ICF Code of Ethics interpretive statements.",
     },
     {
         "question": "What should a coach do if a client requests a session that goes beyond the coach's area of expertise?",
@@ -971,7 +971,7 @@ quiz = [
             "D": "Ignore the attraction and continue coaching as usual",
         },
         "answer": "B",
-        "explanation": "Coaches avoid any romantic engagement with clients and address it if it arises. They seek support, and suspend or end the relationship if the coaching is affected. Source: ICF Code of Ethics, Standards 24 and 17.",
+        "explanation": "Coaches avoid any romantic engagement with clients and address it if it arises. They seek support, and suspend or end the relationship if the coaching is affected. Source: ICF Code of Ethics, Standards 24 and 17; ICF Code of Ethics interpretive statements.",
     },
     {
         "question": "Which of the following best demonstrates a coach's responsibility to uphold confidentiality?",
@@ -1070,7 +1070,7 @@ quiz = [
             "D": "When the client's sponsor requests information",
         },
         "answer": "B",
-        "explanation": "Confidentiality exceptions apply in cases where disclosure is required by law. Source: ICF Code of Ethics, Standard 5.",
+        "explanation": "Confidentiality exceptions apply in cases where disclosure is required by law. Source: ICF Code of Ethics, Standard 5; ICF Code of Ethics interpretive statements.",
     },
     {
         "question": "Which action best demonstrates a coach's commitment to professionalism and ethical development?",
@@ -1961,7 +1961,7 @@ quiz = [
             "D": "Adjust session content to avoid sensitive topics",
         },
         "answer": "B",
-        "explanation": "Addressing power imbalances is essential to creating a safe, open environment where the client feels empowered. Source: ICF Code of Ethics, Standard 11.",
+        "explanation": "Addressing power imbalances is essential to creating a safe, open environment where the client feels empowered. Source: ICF Code of Ethics, Standard 11; ICF Code of Ethics interpretive statements.",
     },
     {
         "question": "How should a coach handle a situation in which the client is seeking advice in an area outside of the coach's expertise?",
@@ -2787,5 +2787,137 @@ quiz = [
         },
         "answer": "C",
         "explanation": "Statements must be true and accurate. Naming the field avoids implying a degree in coaching. Source: ICF Code of Ethics, Standard 21; ICF Ethics FAQs.",
+    },
+    {
+        "question": "A coach starts working with a client without any agreement, written or verbal. Under ICF definitions, what is the status of this relationship?",
+        "options": {
+            "A": "It is a coaching relationship, as long as sessions follow the competencies",
+            "B": "It is not an established coaching relationship without an agreement",
+            "C": "It becomes a coaching relationship after the third session",
+            "D": "It is a coaching relationship if the client pays the coach's normal fee",
+        },
+        "answer": "B",
+        "explanation": "ICF defines the coaching relationship as one established under an agreement that sets out each party's responsibilities. Without one, it is not an established coaching relationship. A written agreement is best practice where culturally appropriate. Source: ICF Code of Ethics, Standard 2; ICF Code of Ethics, key definitions; ICF Code of Ethics interpretive statements.",
+    },
+    {
+        "question": "An internal coach keeps session notes on a company laptop and in company email. Unless the agreement says otherwise, what should the coach be aware of?",
+        "options": {
+            "A": "Company equipment is fine because the coach is bound by confidentiality",
+            "B": "The organization may have the right to access that information",
+            "C": "Notes are only at risk if the coach leaves the company",
+            "D": "Coaching notes on company systems are protected by law",
+        },
+        "answer": "B",
+        "explanation": "Notes and messages on company-owned devices and accounts may belong to the company and are then not confidential. Internal coaches clarify this in the agreement. Source: ICF Code of Ethics, Standards 3 and 6; ICF Code of Ethics interpretive statements.",
+    },
+    {
+        "question": "A court orders a coach to provide information about a client. What applies?",
+        "options": {
+            "A": "Coaches have client privilege, like doctors, and may refuse",
+            "B": "The coach must refuse unless the client agrees to the release",
+            "C": "Coaches have no client privilege and must provide the information",
+            "D": "The coach may refuse if the coaching agreement forbids disclosure",
+        },
+        "answer": "C",
+        "explanation": "Coaches have no client privilege in a court of law. A court order or subpoena is one of the limits of confidentiality the coach explains upfront. Source: ICF Code of Ethics, Standard 5; ICF Code of Ethics interpretive statements.",
+    },
+    {
+        "question": "A coach wants to discuss a difficult case with their coach supervisor. What does the Code's guidance allow?",
+        "options": {
+            "A": "Discussing it in full, since supervisors are bound by confidentiality",
+            "B": "Discussing it without naming the client or the sponsor",
+            "C": "Nothing, unless the client has agreed in writing",
+            "D": "Sharing the session notes, but not the client's name",
+        },
+        "answer": "B",
+        "explanation": "A coach may talk about a case with their mentor coach or supervisor without naming the client or sponsor. Source: ICF Code of Ethics, Standard 5; ICF Code of Ethics interpretive statements.",
+    },
+    {
+        "question": "A coach wants to record sessions with a smart speaker in the room. What does the Code's guidance require?",
+        "options": {
+            "A": "The client's consent before any audio or video recording",
+            "B": "Nothing, if recordings are stored securely and deleted later",
+            "C": "The sponsor's consent, since the sponsor pays for the sessions",
+            "D": "Only telling the client afterwards if the recording is used",
+        },
+        "answer": "A",
+        "explanation": "The client's consent is needed before audio or video recording, including by devices that record a room automatically. Source: ICF Code of Ethics, Standard 7; ICF Code of Ethics interpretive statements.",
+    },
+    {
+        "question": "Despite precautions, someone gains unauthorized access to a coach's client files. What should the coach do?",
+        "options": {
+            "A": "Inform the affected clients immediately",
+            "B": "Inform clients only if their data is misused",
+            "C": "Report it to ICF and wait for guidance before telling anyone",
+            "D": "Change passwords and continue, since precautions were in place",
+        },
+        "answer": "A",
+        "explanation": "If unauthorized people gain access to client data despite preventive measures, the clients must be informed immediately. Source: ICF Code of Ethics, Standard 7; ICF Code of Ethics interpretive statements.",
+    },
+    {
+        "question": "A coach is also a qualified nutritionist. A coaching client asks for nutrition advice. What is recommended?",
+        "options": {
+            "A": "Give the advice within the coaching sessions to save the client time",
+            "B": "Refuse, since coaches may never provide another service to a client",
+            "C": "Use a separate contract so the client knows which role the coach is in",
+            "D": "Give the advice for free, so it doesn't count as a second contract",
+        },
+        "answer": "C",
+        "explanation": "When a coach offers other expertise to a coaching client, separate contracts keep the roles clear and keep coaching distinct from other professions. Source: ICF Code of Ethics, Standards 10 and 23; ICF Code of Ethics interpretive statements.",
+    },
+    {
+        "question": "A coach's website still shows a coaching certification that has lapsed. What does the Code require?",
+        "options": {
+            "A": "Nothing, as the certification was genuinely earned",
+            "B": "Removing it, since it is no longer valid",
+            "C": "Adding the expiry date next to it",
+            "D": "Keeping it until the next renewal cycle",
+        },
+        "answer": "B",
+        "explanation": "Coaches identify their qualifications accurately. A qualification that is no longer valid must be dropped. Source: ICF Code of Ethics, Standard 20; ICF Code of Ethics interpretive statements.",
+    },
+    {
+        "question": "When is it recommended to tell clients and sponsors about ICF's Ethical Conduct Review (complaints) process?",
+        "options": {
+            "A": "Only if the client becomes dissatisfied with the coaching",
+            "B": "At the initial meeting with the client and sponsor",
+            "C": "At the end of the engagement, with the feedback form",
+            "D": "Never, since it may undermine the client's trust",
+        },
+        "answer": "B",
+        "explanation": "Coaches make others aware of the Code's ethical responsibilities. Addressing the ECR process at the initial meeting supports the profession's claim to quality. Source: ICF Code of Ethics, Standard 22; ICF Code of Ethics interpretive statements.",
+    },
+    {
+        "question": "Before starting, a coach realizes a prospective client's values conflict so strongly with their own that the coaching would suffer. What is appropriate?",
+        "options": {
+            "A": "Start anyway, since declining would always be discrimination",
+            "B": "Start, but steer the client toward the coach's own values",
+            "C": "Decline, as long as the reason is not a discriminatory one",
+            "D": "Decline without saying anything about why to anyone",
+        },
+        "answer": "C",
+        "explanation": "A coach may turn down a client for personal reasons such as a value conflict, but not on discriminatory grounds. If reservations would affect quality, the coach should not start. Source: ICF Code of Ethics, Standard 25; ICF Code of Ethics interpretive statements.",
+    },
+    {
+        "question": "In a public online forum, a coach mocks a named colleague's competence. Which part of the Code does this conflict with most?",
+        "options": {
+            "A": "Standard 19, on ICF Members' contact data",
+            "B": "'Doing good': refer to colleagues positively or neutrally",
+            "C": "Nothing, since it is a personal opinion outside coaching",
+            "D": "Standard 26, on intellectual property",
+        },
+        "answer": "B",
+        "explanation": "Doing good rather than only avoiding bad includes referring to colleagues positively or neutrally and not belittling their competence. General discussion of quality is still fine. Source: ICF Code of Ethics, Standard 28; ICF Code of Ethics interpretive statements.",
+    },
+    {
+        "question": "A client says they want to end the coaching relationship now. What is appropriate for the coach?",
+        "options": {
+            "A": "Respect the decision; an optional closing session for feedback can be offered",
+            "B": "Require a final session before releasing the client from the contract",
+            "C": "Ask the sponsor to persuade the client to continue the coaching",
+            "D": "End the relationship at once, without any questions, to respect the decision",
+        },
+        "answer": "A",
+        "explanation": "The coach must respect a client's request to end. It is fine to invite an optional, voluntary closing session for feedback. Source: ICF Code of Ethics, Standard 9; ICF Code of Ethics interpretive statements.",
     },
 ]
