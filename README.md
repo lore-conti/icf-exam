@@ -9,14 +9,12 @@ A simple web-based quiz application using Python and Flask to help preparation f
 - Optional shared password; no database, quiz progress is kept in the signed session cookie
 
 ## Questions source
-The questions are constructed using the following sources of information:
-- Introducing the ICF ACC Credential Exam
-- Sample ACC Exam Questions
-- ICF Code of Ethics
-- ICF Core Competencies
-- ICF Core Competencies Markers
-- ICF ETHICS FAQs
-- ICF CORE VALUES
+230 questions, written with AI help and reviewed against the official ICF documents that the ACC Exam tests:
+- ICF Code of Ethics (2020 version), Ethical Standards 1-28
+- 2019 ICF Core Competencies and their markers
+- ICF definition of coaching and ICF guidance on referring a client to therapy
+
+Each explanation ends with its source. See [REVIEW.md](REVIEW.md) for what the December 2026 review changed.
 
 ## Run locally
 ```
