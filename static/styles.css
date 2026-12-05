@@ -86,3 +86,17 @@ footer {
     font-size: 12px;
     color: #7a8ca9;
 }
+
+.sources {
+    margin-top: 32px;
+    padding-top: 12px;
+    border-top: 1px solid #e1e8f5;
+    text-align: left;
+}
+
+.sources p {
+    font-size: 12px;
+    line-height: 1.5;
+    color: #7a8ca9;
+    margin: 6px 0;
+}
