@@ -3,80 +3,51 @@
 A simple web-based quiz application using Python and Flask to help preparation for ICF Exam. This app displays multiple-choice questions, provides feedback, and shows the final score.
 
 ## Features
-- Presents multiple-choice questions one at a time
-- Shows feedback after each question, including correct and incorrect answers
-- Tracks and displays the total and correct answers
-- Shows a final score and an option to restart the quiz
+- Multiple-choice questions in random order, with answer options shuffled on each question
+- Feedback and explanation after each answer
+- Running score, final score, and restart
+- Optional shared password; no database, quiz progress is kept in the signed session cookie
 
 ## Questions source
 The questions are constructed using the following sources of information:
 - Introducing the ICF ACC Credential Exam
 - Sample ACC Exam Questions
-- ICF Code of Ethics 
+- ICF Code of Ethics
 - ICF Core Competencies
 - ICF Core Competencies Markers
-- ICF ETHICS FAQs 
+- ICF ETHICS FAQs
 - ICF CORE VALUES
 
-## Setup
-### Prerequisites
-- Python 3.x
-- Flask
-
-### Installation
-Clone the repository:
-
-`git clone https://github.com/<your-username/your-repositor>y.git`
-
-Install the required Python packages:
-
-`pip install -r requirements.txt`
-
-## Virtual Environment 
-### Create Virtual Environment
-`python -m venv venv`
-### Activate Virtual Environment
-`venv/bin/activate`
-`.\venv\Scripts\activate`
-### Deactivate Virtual Environment
-`deactivate`
+## Run locally
+```
+git clone https://github.com/lore-conti/icf-exam.git
+cd icf-exam
+python -m venv venv
+source venv/bin/activate        # Windows: .\venv\Scripts\activate
+pip install -r requirements.txt
+python app.py
+```
+Open http://127.0.0.1:5000. On Windows, `set_env_variables.bat` sets development values.
 
 ## Configuration
-Persistent Secret Key:
-* For production deployments, it’s crucial to have a persistent secret key to avoid invalidating user sessions when the application restarts.
-* Set SECRET_KEY in the environment to ensure stability.
-Fallback (Development):
-* Generating a random key with os.urandom is useful for local development and testing environments but is not recommended for production.
+| Variable | Purpose |
+|---|---|
+| `SECRET_KEY` | Signs the session cookie. Must be fixed in production, or sessions reset on every restart. |
+| `APP_PASSWORD` | Shared password for the quiz. If unset, the quiz is open to anyone. |
+| `FLASK_DEBUG` | Set to `1` for debug mode when running `python app.py`. |
 
-Always use a fixed, secure secret key in production, stored in a safe place like environment variables or a secret management tool.
+## Deploy on Render
+`render.yaml` defines a single free web service (`gunicorn app:app`). Create it as a Blueprint, or on an existing service set the start command to `gunicorn app:app` and add `SECRET_KEY` and `APP_PASSWORD` as environment variables. No database is needed.
 
+## File overview
+* `app.py`: routes and quiz logic
+* `quiz_data.py`: questions, options, correct answers and explanations
+* `templates/`: `login.html`, `quiz.html`, `result.html`, `finish.html`
+* `static/styles.css`: styles
+* `render.yaml`: Render deployment
 
-## Create the db for production
-```python
->>> from app import db
->>> db.create_all()
->>> exit()
-```
-
-## Usage
-Start the Flask server:
-`python app.py`
-
-Then go to http://127.0.0.1:5000 in your browser to start the quiz.
-
-## File Overview
-* app.py: The main Flask application file, containing the routes and core logic for the quiz application.
-* quiz_data.py: Holds the collection of quiz questions, answer options, correct answers, and explanations.
-* static/:
-  * styles.css: The CSS stylesheet that defines the visual styles for the application.
-* templates/:
-  * quiz.html: Renders the user interface for displaying the multiple-choice quiz questions and answer options.
-  * result.html: Displays the feedback to the user after they submit an answer, indicating if it was correct or incorrect.
-  * finish.html: Shows the final score and provides an option to restart the quiz.
-* requirements.txt: Lists the Python package dependencies required to run the application.
-
-## Adding New Questions
-To add questions, open quiz_data.py and add a dictionary to the quiz list in this format:
+## Adding new questions
+Add a dictionary to the `quiz` list in `quiz_data.py`. Options are shuffled at runtime, so the letter of the correct answer in the file does not matter.
 ```python
 {
     "question": "Sample question?",

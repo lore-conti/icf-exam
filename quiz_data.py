@@ -198,28 +198,6 @@ quiz = [
         "explanation": "A coach should welcome feedback to ensure the coaching process meets the client's needs and expectations (ICF Core Competency 3).",
     },
     {
-        "question": "Which competency best describes a coach's role in maintaining client autonomy in the coaching process?",
-        "options": {
-            "A": "Establishes and Maintains Agreements",
-            "B": "Facilitates Client Growth",
-            "C": "Listens Actively",
-            "D": "Evokes Awareness",
-        },
-        "answer": "B",
-        "explanation": "Client autonomy is central to client growth, and coaches should support clients in setting their own goals and actions (ICF Core Competency 8). Reference: ICF Core Competency 8: Facilitates Client Growth.",
-    },
-    {
-        "question": "A coach realizes they have a personal bias against the client's profession. What is the best course of action?",
-        "options": {
-            "A": "Disclose the bias to the client immediately.",
-            "B": "Stop coaching and refer the client to another coach.",
-            "C": "Reflect on and manage the bias to maintain an open and supportive mindset.",
-            "D": "Continue coaching without addressing the bias.",
-        },
-        "answer": "C",
-        "explanation": "Coaches should maintain an open, flexible mindset and manage personal biases to ensure objectivity (ICF Core Competency 2). Reference: ICF Core Competency 2: Embodies a Coaching Mindset.",
-    },
-    {
         "question": "If a coach is working with a client who discloses harmful intentions toward another person, the coach should:",
         "options": {
             "A": "Keep the information confidential.",
