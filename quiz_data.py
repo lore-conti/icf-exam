@@ -36,7 +36,7 @@ quiz = [
             "D": "Offer the client advice based on personal experience.",
         },
         "answer": "B",
-        "explanation": "According to ICF guidelines, coaches should refer clients to appropriate professionals if issues go beyond coaching competencies. Source: Core Competency 1.7; ICF guidance on referring a client to therapy.",
+        "explanation": "According to ICF guidelines, coaches should refer clients to appropriate professionals if issues go beyond coaching competencies. Source: Core Competency 1.7; ICF, Referring a Client to Therapy (2018).",
     },
     {
         "question": "A client feels anxious about sharing sensitive information in coaching. How can the coach address this concern effectively?",
@@ -91,7 +91,7 @@ quiz = [
             "D": "Moving straight on to new goals to restore momentum.",
         },
         "answer": "B",
-        "explanation": "When coaching stops adding value, the coach explores this with the client, then changes the relationship or recommends another professional or resource. Source: ICF Code of Ethics, Standard 8; Core Competency 1.7.",
+        "explanation": "Distress that blocks progress is one of ICF's reasons to refer. The coach first explores what is happening and shares their concern, then discusses a referral. Source: ICF Code of Ethics, Standard 8; Core Competency 1.7; ICF, Referring a Client to Therapy (2018).",
     },
     {
         "question": "Which competency involves helping the client explore new perspectives?",
@@ -113,7 +113,7 @@ quiz = [
             "D": "Explore alternative coaching methods to lift the client's mood.",
         },
         "answer": "C",
-        "explanation": "Coaches are ethically required to refer clients to professionals when mental health concerns arise that exceed the scope of coaching. Source: ICF Code of Ethics, Standard 5; Core Competency 1.7.",
+        "explanation": "Suicidal thoughts call for immediate referral. If the coach believes the person is in imminent danger, ICF's guidance is to call the local emergency number and stay with them until help arrives. Source: ICF Code of Ethics, Standard 5; Core Competency 1.7.",
     },
     {
         "question": "A client wishes to explore issues from their past that they believe are impacting their current behavior. How should the coach respond?",
@@ -124,7 +124,7 @@ quiz = [
             "D": "Advise the client to move past these events on their own.",
         },
         "answer": "B",
-        "explanation": "Coaching focuses on present and future goals, while therapy addresses unresolved issues from the past. Coaches should refer clients needing deeper exploration of past issues. Source: ICF Code of Ethics, Standard 23; Core Competencies 1.6 and 1.7; ICF guidance on referring a client to therapy; ICF Ethics FAQs.",
+        "explanation": "Coaching focuses on present and future goals, while therapy addresses unresolved issues from the past. Coaches should refer clients needing deeper exploration of past issues. Source: ICF Code of Ethics, Standard 23; Core Competencies 1.6 and 1.7; ICF, Referring a Client to Therapy (2018); ICF Ethics FAQs.",
     },
     {
         "question": "When a coach works with both a client and their sponsor, what is essential to clarify in the coaching agreement?",
@@ -157,7 +157,7 @@ quiz = [
             "D": "The client is unable to complete an agreed-upon action step.",
         },
         "answer": "C",
-        "explanation": "Coaches refer clients to other support professionals when signs of severe mental health distress go beyond the scope of coaching. Source: Core Competency 1.7; ICF guidance on referring a client to therapy.",
+        "explanation": "Coaches refer clients to other support professionals when signs of severe mental health distress go beyond the scope of coaching. Source: Core Competency 1.7; ICF, Referring a Client to Therapy (2018).",
     },
     {
         "question": "What is the main reason a coach should refrain from giving direct advice?",
@@ -597,7 +597,7 @@ quiz = [
             "D": "If the client is not progressing toward their goals",
         },
         "answer": "B",
-        "explanation": "Coaches must refer clients to appropriate professionals when issues exceed their scope of practice. Source: Core Competency 1.7; ICF guidance on referring a client to therapy.",
+        "explanation": "Coaches must refer clients to appropriate professionals when issues exceed their scope of practice. Source: Core Competency 1.7; ICF, Referring a Client to Therapy (2018).",
     },
     {
         "question": "A coach realizes that they have biases affecting their work with a client. The best course of action is to:",
@@ -696,7 +696,7 @@ quiz = [
             "D": "The client's family suggests it during a three-way meeting",
         },
         "answer": "B",
-        "explanation": "Coaches should refer clients to appropriate professionals when mental health concerns arise beyond the scope of coaching. Source: Core Competency 1.7; ICF guidance on referring a client to therapy.",
+        "explanation": "Coaches should refer clients to appropriate professionals when mental health concerns arise beyond the scope of coaching. Source: Core Competency 1.7; ICF, Referring a Client to Therapy (2018).",
     },
     {
         "question": "A coach asks a client permission to explore a sensitive topic. This action demonstrates:",
@@ -861,7 +861,7 @@ quiz = [
             "D": "Therapy uses coaching methods to support future growth",
         },
         "answer": "C",
-        "explanation": "Coaching is forward-looking and growth-oriented, while therapy often involves exploring past experiences to address emotional or psychological issues. Source: Core Competency 1.6; ICF guidance on referring a client to therapy.",
+        "explanation": "Coaching is forward-looking and growth-oriented, while therapy often involves exploring past experiences to address emotional or psychological issues. Source: Core Competency 1.6; ICF, Referring a Client to Therapy (2018).",
     },
     {
         "question": "When is it necessary to refer a client to a mental health professional?",
@@ -872,7 +872,7 @@ quiz = [
             "D": "If the client feels stuck in their career path and lacks direction",
         },
         "answer": "B",
-        "explanation": "Coaches should refer clients to mental health professionals if issues exceed the scope of coaching and require specialized care. Source: Core Competency 1.7; ICF guidance on referring a client to therapy.",
+        "explanation": "Coaches should refer clients to mental health professionals if issues exceed the scope of coaching and require specialized care. Source: Core Competency 1.7; ICF, Referring a Client to Therapy (2018).",
     },
     {
         "question": "What should a coach do if a client continually revisits trauma that impacts their daily life?",
@@ -883,7 +883,7 @@ quiz = [
             "D": "Continue coaching but avoid discussing the past",
         },
         "answer": "C",
-        "explanation": "Coaches should refer clients with unresolved trauma to professionals qualified to address mental health issues. Source: Core Competency 1.7; ICF guidance on referring a client to therapy.",
+        "explanation": "Coaches should refer clients with unresolved trauma to professionals qualified to address mental health issues. Source: Core Competency 1.7; ICF, Referring a Client to Therapy (2018).",
     },
     {
         "question": "What is the purpose of the coaching agreement?",
@@ -1136,7 +1136,7 @@ quiz = [
             "D": "When the client feels unsure about their goals.",
         },
         "answer": "B",
-        "explanation": "Coaches should refer clients to mental health professionals if they display signs of mental health concerns beyond the scope of coaching. Source: Core Competency 1.7; ICF guidance on referring a client to therapy.",
+        "explanation": "Coaches should refer clients to mental health professionals if they display signs of mental health concerns beyond the scope of coaching. Source: Core Competency 1.7; ICF, Referring a Client to Therapy (2018).",
     },
     {
         "question": "How should a coach handle a situation where the client expresses frustration about their lack of progress?",
@@ -1224,7 +1224,7 @@ quiz = [
             "D": "Help the client reframe their past experiences.",
         },
         "answer": "B",
-        "explanation": "Addressing unresolved trauma is beyond the scope of coaching and should be referred to a mental health professional. Source: Core Competency 1.7; ICF guidance on referring a client to therapy.",
+        "explanation": "Addressing unresolved trauma is beyond the scope of coaching and should be referred to a mental health professional. Source: Core Competency 1.7; ICF, Referring a Client to Therapy (2018).",
     },
     {
         "question": "How does coaching differ from therapy?",
@@ -1252,12 +1252,12 @@ quiz = [
         "question": "A coach has a client who appears increasingly anxious and stressed. What is the best course of action?",
         "options": {
             "A": "Teach the client relaxation techniques to manage the stress",
-            "B": "Explore what is happening; discuss referral if needed",
-            "C": "Advise the client to talk to family members about it",
-            "D": "Focus only on the client's professional goals",
+            "B": "Share your concern, explore it, and discuss a mental health referral",
+            "C": "Advise the client to talk it through with family members first",
+            "D": "Focus only on the client's professional goals and leave it there",
         },
         "answer": "B",
-        "explanation": "Coaches explore what the client is experiencing and refer to a mental health professional when the signs point beyond coaching. Source: Core Competency 1.7; ICF guidance on referring a client to therapy.",
+        "explanation": "Marked mood changes such as growing anxiety are warning signs in ICF's referral guidance. The coach raises the concern directly and with care, listens, and encourages the client to seek help. Mental health is a spectrum, so duration, frequency and intensity matter. Source: Core Competency 1.7; ICF, Referring a Client to Therapy (2018).",
     },
     {
         "question": "When should a coach clarify the boundaries of coaching with a client?",
@@ -1279,7 +1279,7 @@ quiz = [
             "D": "If the client lacks the motivation to complete agreed tasks.",
         },
         "answer": "C",
-        "explanation": "Coaches should refer clients showing signs of distress that may require therapeutic intervention. Source: Core Competency 1.7; ICF guidance on referring a client to therapy.",
+        "explanation": "Coaches should refer clients showing signs of distress that may require therapeutic intervention. Source: Core Competency 1.7; ICF, Referring a Client to Therapy (2018).",
     },
     {
         "question": "Which of the following stays within the boundaries of coaching?",
@@ -1317,13 +1317,13 @@ quiz = [
     {
         "question": "A client repeatedly discusses emotional struggles that disrupt progress. The coach should:",
         "options": {
-            "A": "Discuss these issues and suggest coping strategies.",
-            "B": "Explore what support they need, and refer if needed.",
+            "A": "Discuss the issues and suggest practical coping strategies.",
+            "B": "Share your concern and encourage a mental health referral.",
             "C": "Redirect the client to focus on their coaching goals.",
             "D": "Avoid discussing emotions during the coaching sessions.",
         },
         "answer": "B",
-        "explanation": "The coach explores what the client needs and recommends another professional when the coaching is no longer the right support. Source: ICF Code of Ethics, Standard 8; Core Competency 1.7.",
+        "explanation": "When an emotional issue becomes a barrier to progress in coaching, ICF's referral guidance says to raise it directly and with care, normalize therapy, and encourage the client to seek help. Source: ICF Code of Ethics, Standard 8; Core Competency 1.7; ICF, Referring a Client to Therapy (2018).",
     },
     {
         "question": "Which statement best defines the boundary between coaching and mentoring?",
@@ -1576,7 +1576,7 @@ quiz = [
             "D": "The client requests advice on managing work-related stress.",
         },
         "answer": "C",
-        "explanation": "Coaches should refer clients to mental health professionals when there are indications of serious emotional issues that may impede the coaching process. Source: Core Competency 1.7; ICF guidance on referring a client to therapy.",
+        "explanation": "Coaches should refer clients to mental health professionals when there are indications of serious emotional issues that may impede the coaching process. Source: Core Competency 1.7; ICF, Referring a Client to Therapy (2018).",
     },
     {
         "question": "What is the primary purpose of establishing a coaching agreement?",
@@ -1631,7 +1631,7 @@ quiz = [
             "D": "Continue coaching as normal, focusing on future goals",
         },
         "answer": "B",
-        "explanation": "Coaches are encouraged to refer clients with unresolved emotional issues to qualified mental health professionals, as coaching is not a substitute for therapy. Source: Core Competency 1.7; ICF guidance on referring a client to therapy.",
+        "explanation": "Coaches are encouraged to refer clients with unresolved emotional issues to qualified mental health professionals, as coaching is not a substitute for therapy. Source: Core Competency 1.7; ICF, Referring a Client to Therapy (2018).",
     },
     {
         "question": "How is coaching fundamentally different from consulting?",
@@ -1752,7 +1752,7 @@ quiz = [
             "D": "Advise the client to ignore these issues until after the coaching process",
         },
         "answer": "C",
-        "explanation": "Coaches must recognize when a client may benefit from therapy and make an appropriate referral to maintain ethical boundaries and provide the client with the support they need. Source: Core Competency 1.7; ICF guidance on referring a client to therapy.",
+        "explanation": "Coaches must recognize when a client may benefit from therapy and make an appropriate referral to maintain ethical boundaries and provide the client with the support they need. Source: Core Competency 1.7; ICF, Referring a Client to Therapy (2018).",
     },
     {
         "question": "Which of the following best distinguishes coaching from mentoring?",
@@ -1873,7 +1873,7 @@ quiz = [
             "D": "Refer to a mental health professional; keep coaching if it helps",
         },
         "answer": "D",
-        "explanation": "Coaching is not a substitute for therapy. ICF's FAQs add that coaching can continue alongside therapy if the client wants it and sees value in it. Source: ICF Code of Ethics, Standard 8; Core Competency 1.7; ICF guidance on referring a client to therapy; ICF Ethics FAQs.",
+        "explanation": "Coaching is not a substitute for therapy. ICF's FAQs add that coaching can continue alongside therapy if the client wants it and sees value in it. Source: ICF Code of Ethics, Standard 8; Core Competency 1.7; ICF, Referring a Client to Therapy (2018); ICF Ethics FAQs.",
     },
     {
         "question": "Which statement best defines the boundary between coaching and consulting?",
@@ -2919,5 +2919,27 @@ quiz = [
         },
         "answer": "A",
         "explanation": "The coach must respect a client's request to end. It is fine to invite an optional, voluntary closing session for feedback. Source: ICF Code of Ethics, Standard 9; ICF Code of Ethics interpretive statements.",
+    },
+    {
+        "question": "A father pays for coaching for his adult son but hasn't signed the coaching agreement. The son is eager to start. What does ICF guidance recommend?",
+        "options": {
+            "A": "Start the sessions, since payment shows the father agrees",
+            "B": "Ask the son to push his father to sign during the sessions",
+            "C": "Have the agreement signed and returned before coaching starts",
+            "D": "Rely on the verbal agreement made on the first video call",
+        },
+        "answer": "C",
+        "explanation": "The agreement covering roles, responsibilities and confidentiality is created, discussed and signed before coaching starts. It protects both coach and client. Source: ICF Code of Ethics, Standards 1 and 2; ICF ethics case studies.",
+    },
+    {
+        "question": "Months into a team engagement, the sponsor objects that a team member used a session for a personal topic. The agreement didn't address this. What is the best next step?",
+        "options": {
+            "A": "Agree with the sponsor and keep all future sessions strictly professional",
+            "B": "Tell the sponsor what the team member discussed so they can judge",
+            "C": "Revisit the agreement openly with the sponsor and the clients",
+            "D": "Ignore the objection, since personal topics are the client's choice",
+        },
+        "answer": "C",
+        "explanation": "Terms are explained and agreed with client and sponsor upfront, and the coach adjusts the agreement when something needs adjusting, openly with all parties. Source: ICF Code of Ethics, Standards 1 and 2; ICF ethics case studies.",
     },
 ]

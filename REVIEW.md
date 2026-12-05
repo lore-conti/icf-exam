@@ -1,47 +1,52 @@
 # Question review, December 2026
 
-All 230 questions were checked against the official ICF documents that the ACC Exam tests:
+All questions were checked against the ICF documents that the ACC Exam currently tests:
 
-- **ICF Code of Ethics** (2020 version, rev. 2021), Ethical Standards 1-28 and key definitions
-- **2019 ICF Core Competencies**, competencies 1-8 and their numbered markers (for example 7.10)
-- **ICF definition of coaching**
-- ICF guidance on referring a client to therapy, for the referral questions
-- **ICF Ethics FAQs**, ICF's worked answers to practical cases under each of the 28 standards
-- **ICF Core Values** (rev. 2022)
-- **ICF Code of Ethics interpretive statements**, ICF's guidance on how each standard applies
+| Document | Version |
+|---|---|
+| ICF Code of Ethics, Ethical Standards 1-28 and key definitions | 2020, rev. 06.25.21 |
+| ICF Code of Ethics interpretive statements | for the 2020 Code |
+| ICF Ethics FAQs | for the 2020 Code |
+| ICF ethics case studies, Standards 1 and 2 | for the 2020 Code |
+| ICF Core Competencies, competencies 1-8 and their numbered sub-points | 2019 |
+| ICF Core Values | rev. 01.26.22 |
+| ICF definition of coaching | as in the 2020 Code |
+| Referring a Client to Therapy, one-sheet (Hullinger and DiGirolamo) | ICF, 2018 |
 
 ICF published a new Code of Ethics (in force 1 April 2025) and updated Core Competencies (September 2025). The ACC Exam still tests the 2020 Code and 2019 competencies; the new PCC-MCC Exam uses the 2025 versions. If the ACC Exam moves to the 2025 documents, the Code citations need renumbering (the 2025 Code groups standards into sections 1.x to 5.x).
+
+**Citation numbering.** Core Competency citations use the sub-points of the 2019 competencies (1.1 to 8.8). ICF's PCC markers use a different numbering (for example 6.7 is a marker for summarizing). Some original questions cited markers; they now cite competency sub-points like the rest.
 
 ## What changed
 
 | Change | Questions |
 |---|---|
-| Keyed answer wrong or not defensible | 11 |
+| Keyed answer wrong or not defensible | 9 |
 | Two or more options were correct | 10 |
 | Near-duplicate replaced | 6 |
-| Wording, typo or citation fix | 23 |
-| Citation pointed to the wrong standard or a marker that does not exist | 14 (included above) |
+| Wording, typo or citation fix | 25 |
+| Citation pointed to the wrong standard or competency | 10 (included above) |
+| New questions | 37 (#231 to #267) |
 
-Every explanation now ends with a precise source, for example `Source: ICF Code of Ethics, Standard 12` or `Source: Core Competencies 5.6`. Before, most cited a whole competency, a Code section, or repeated the same reference twice.
+Every explanation now ends with a precise source, for example `Source: ICF Code of Ethics, Standard 12` or `Source: Core Competency 5.6`.
 
-**Length giveaway.** The correct option was the longest in 161 of 230 questions (70%). After rewording options in 148 questions it is the longest in 43 of 265 (16%), below the 25% you'd expect by chance, and never by more than 10%.
+**Length giveaway.** The correct option was the longest in 161 of the original 230 questions (70%). After rewording options it is the longest in 45 of 267 (17%), below the 25% you'd expect by chance, and never by more than 10%.
 
 **Answer letters.** The app shuffles options on every question, so the letter of the answer in `quiz_data.py` no longer matters.
 
-## New questions (#231 to #253)
+## Patterns worth knowing
 
-The bank had no questions on the ICF Core Values and missed most of the cases ICF answers in its Ethics FAQs. 23 questions were added:
+- **Referral.** ICF's referral guidance names four reasons to refer: the issue is outside the coach's competence, interferes with daily functioning, blocks progress in coaching, or involves deep-seated emotions. It also says mental health is a spectrum, so watch duration, frequency and intensity, and consult a supervisor when unsure. Questions that keyed a referral for any emotion now ask the coach to explore and raise the concern first (#6, #8); questions with clear warning signs or blocked progress key referral, worded the way ICF recommends (#114, #120).
+- **Confidentiality.** The Code makes confidentiality conditional on what was agreed and on the exceptions in Standard 5 (illegal activity, legal requirements, serious risk of harm), and its definition allows release with consent. Questions that promised unconditional confidentiality, or treated client consent as no basis for sharing, were fixed (#4, #73, #141).
+- **Gifts.** The Code has no rule on gifts from clients. #167 now tests the conflict-of-interest standard, and #72 (an undisclosed gift as a violation) now tests misrepresenting credentials (Standard 20).
+- **Scenario items #200 to #230** are in the style of ICF's sample questions. Their keyed answers hold up against the competencies; only citations, typos and option lengths changed.
 
-- **Core Values (#231 to #235):** the four values, what each one covers, and how the ethical principles relate to them.
-- **Ethics FAQs (#236 to #253):** billing for missed sessions without a clause (Standard 2), agreements for pro bono clients, honoring rates during a valid contract, what a minor's parent may be told (Standard 4), former clients as references and visible appointment calendars (Standard 3), record retention (Standard 7), hugs and sharing non-coaching expertise (Standard 23), dating a client (Standard 24), managers coaching people they evaluate (Standard 18), selling other products and unexpected referral gifts (Standard 12), continuing education (Standard 16), who owns the results (Standard 22), refunds when a client stops early (Standard 9), responsibility for an assistant's breach (Standard 15), and how to list a non-coaching degree (Standard 21).
+## New questions
 
-The FAQs also confirmed or refined existing answers: coaching can continue alongside therapy if the client sees value (#5, #170), coaches can't charge for missed sessions unless the agreement says so (#32, #230), past-focused work goes to another professional (#11), and family members can be coached if the agreement says so (#158).
-
-## New questions from the interpretive statements (#254 to #265)
-
-The interpretive statements cover cases neither the bank nor the FAQs did: when a coaching relationship exists at all (Standard 2), notes on company devices (Standards 3 and 6), court orders and supervision as limits of confidentiality (Standard 5), consent to record and data breaches (Standard 7), separate contracts for non-coaching expertise (Standard 10), lapsed qualifications (Standard 20), telling clients about the complaints process (Standard 22), declining a client over a value conflict (Standard 25), belittling colleagues (Standard 28), and closing sessions (Standard 9).
-
-They also confirmed existing answers on referral fees (#1), bias and value conflicts (#16), attraction to a client (#88), legal disclosure (#97) and power differences (#178).
+- **#231 to #235, Core Values:** the four values, what each covers, and how the ethical principles relate to them.
+- **#236 to #253, Ethics FAQs:** billing for missed sessions, pro bono agreements, rates during a valid contract, minors and parents, references, visible calendars, record retention, hugs, sharing non-coaching expertise, dating a client, managers coaching people they evaluate, selling other products, unexpected referral gifts, continuing education, who owns the results, refunds, an assistant's breach, and listing a non-coaching degree.
+- **#254 to #265, interpretive statements:** when a coaching relationship exists, notes on company devices, court orders, supervision, recording consent, data breaches, separate contracts, lapsed qualifications, the complaints process, value conflicts, belittling colleagues, and closing sessions.
+- **#266 and #267, case studies:** starting before the agreement is signed, and a sponsor objecting to scope mid-engagement.
 
 ## Question by question
 
@@ -65,10 +70,6 @@ Numbers are 1-based, as shown in the app's "Question ref" line. Questions not li
   Steering the client back to the original goal ignores CC 3.10: the coach keeps toward the desired outcome unless the client indicates otherwise.
 - **#99** A client in a high-risk occupation discloses a safety issue that puts colleagues at serious risk of harm. How should the coach proceed?  
   Keyed answer (advise the client to tell the employer) is advice-giving and ignores the serious-risk-of-harm exception in Standard 5.
-- **#114** A coach has a client who appears increasingly anxious and stressed. What is the best course of action?  
-  Anxiety and stress alone are not a referral signal. The coach explores first and refers if the signs point beyond coaching.
-- **#120** A client repeatedly discusses emotional struggles that disrupt progress. The coach should:  
-  Emotional struggles alone are not a referral signal; Standard 8 asks the coach to notice and discuss first.
 - **#167** What should a coach do if a client offers a valuable gift?  
   The Code has no rule requiring coaches to decline gifts. The relevant test is whether a conflict of interest arises (Standard 18).
 
@@ -128,8 +129,12 @@ Numbers are 1-based, as shown in the app's "Question ref" line. Questions not li
   The ICF definition of coaching is not part of Core Competency 1.
 - **#90** If a coach becomes aware of illegal activities discussed by the client, what action should the coach take?  
   Explanation claimed an absolute duty to report. The Code says the coach may need to inform authorities, under the agreed limits of confidentiality.
+- **#114** A coach has a client who appears increasingly anxious and stressed. What is the best course of action?  
+  The original key (refer) was close: growing anxiety is one of the warning signs in ICF's referral guidance. The answer now follows ICF's referral steps: raise the concern, explore it, then refer.
 - **#117** Which of the following stays within the boundaries of coaching?  
   The question was unclear ('is a coaching boundary').
+- **#120** A client repeatedly discusses emotional struggles that disrupt progress. The coach should:  
+  ICF's referral guidance lists emotional issues that block progress in coaching as a reason to refer, so the key stays referral, worded the way ICF recommends making it.
 - **#155** When a client asks the coach for specific career advice, how should the coach respond?  
   Keyed answer said the coach 'suggests strategies'.
 - **#177** When is it appropriate to end a coaching relationship?  
@@ -141,27 +146,21 @@ Numbers are 1-based, as shown in the app's "Question ref" line. Questions not li
 - **#195** If a client requests coaching on a topic that the coach feels is outside their area of competence, what should the coach do?  
   Citation was wrong (Standard 18 is conflicts of interest).
 - **#201** As an action step, your client mentions they will light a candle in a cathedral as a prayer to St. Anthony. What is the BEST way to react?  
-  Citation pointed to 4.1; the explanation describes 1.2.
+  Explanation and source aligned on Core Competency 1.2 (the original 4.1 also mentions values and beliefs).
 - **#202** Your client is talking negatively about their boss, calling them 'stupid'. How should you reflect back?  
   Corrupted quote characters in the question and option B.
 - **#204** Your client's sponsor asks, 'Is your client making any progress?' at a networking event. How do you respond?  
   Corrupted quote characters in the question.
 - **#211** Your client is excited about Formula 1 racing, which you find boring. What is the BEST way to respond?  
-  Citation was 5.4 (strong emotions); curiosity is 5.2.
+  The original cited PCC marker 5.4 (curiosity); the bank now cites competency sub-points throughout, where curiosity is 5.2.
 - **#218** You notice a client’s behavioral pattern across sessions. How do you respond?  
-  Cited marker 6.7 does not exist; patterns across sessions is 6.6.
+  Cited 6.7, a PCC marker about summarizing; noticing patterns across sessions is competency 6.6.
 - **#219** Your client brings up a personal dilemma that makes you uncomfortable. What is the BEST way to proceed?  
-  Cited 4.6 (coach vulnerability); managing one's own emotions is 5.3.
+  Cited 4.6 (the coach's openness and vulnerability); managing one's own emotions is 5.3.
 - **#220** Your client suddenly has an AHA moment during the session. What is the BEST response?  
-  Cited 5.5; creating space for silence and reflection is 5.6.
+  The original cited PCC marker 5.5 (silence); the competency sub-point is 5.6.
 - **#221** Your client mentions plans to bring in external consultants for an issue. What is the BEST way to react?  
-  Cited 6.5 (words, tone, body language); asking about what the client wants is 7.3.
+  Cited 6.5 (words, tone and body language); asking about what the client wants is 7.3.
 - **#226** Your client is animatedly sharing a story and generating insights. What should you do?  
-  Cited marker 6.7 does not exist; summarizing learning is 8.6.
+  The original cited PCC marker 6.7 (summarizing); the competency sub-point for summarizing learning is 8.6.
 
-## Patterns worth knowing
-
-- **Referral.** ICF's guidance is to refer when signs go beyond the scope of coaching, not whenever a client shows strong emotion or stress. Questions #6, #8, #114 and #120 keyed an immediate referral and now key exploring first. Questions with clear signs of severe distress, suicidal thoughts or trauma still key referral.
-- **Confidentiality.** The Code makes confidentiality conditional on what was agreed and on the exceptions in Standard 5 (illegal activity, legal requirements, serious risk of harm). Questions that promised unconditional confidentiality, or treated client consent as not a valid basis for sharing, were fixed (#4, #73, #141).
-- **Gifts.** The Code has no rule on gifts. #167 now tests the conflict-of-interest standard, and #72 (an undisclosed gift as a violation) now tests misrepresenting credentials (Standard 20).
-- **Scenario items #200 to #230** are in the style of the official ACC sample questions. Their keyed answers hold up against the competencies; only citations, typos and option lengths changed.
