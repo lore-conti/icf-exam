@@ -1,226 +1,170 @@
-from flask import Flask, render_template, request, redirect, url_for, session, flash
+import hmac
+import logging
+import os
+import random
+from datetime import timedelta
+
+from flask import Flask, flash, redirect, render_template, request, session, url_for
 from flask_limiter import Limiter
 from flask_limiter.util import get_remote_address
-from config import Config
-from models import db
-from db_utils import initialize_db, create_user, get_user_by_email, validate_user
-import random
+
 from quiz_data import quiz
-from sqlalchemy import inspect
-import logging
 
-# Initialize Flask App
+LABELS = ["A", "B", "C", "D"]
+
 app = Flask(__name__)
-app.config.from_object(Config)
-
-# Configure logging
 logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s: %(message)s")
-app.logger.setLevel(logging.INFO)
 
-# Initialize Extensions
-db.init_app(app)
-limiter = Limiter(get_remote_address, app=app)
+SECRET_KEY = os.environ.get("SECRET_KEY")
+if not SECRET_KEY:
+    app.logger.warning("SECRET_KEY not set: using a random key, sessions reset on restart.")
+    SECRET_KEY = os.urandom(32)
+APP_PASSWORD = os.environ.get("APP_PASSWORD", "")
+if not APP_PASSWORD:
+    app.logger.warning("APP_PASSWORD not set: the quiz is open to anyone.")
+
+app.config.update(
+    SECRET_KEY=SECRET_KEY,
+    PERMANENT_SESSION_LIFETIME=timedelta(days=7),
+    SESSION_COOKIE_HTTPONLY=True,
+    SESSION_COOKIE_SAMESITE="Lax",
+    SESSION_COOKIE_SECURE=os.environ.get("RENDER") == "true",
+)
+
+limiter = Limiter(get_remote_address, app=app, storage_uri="memory://")
 
 
 @app.before_request
-def make_session_permanent():
-    """Ensure sessions are permanent and set a suitable duration."""
+def require_login():
     session.permanent = True
-    app.permanent_session_lifetime = Config.SESSION_LIFETIME
-    app.logger.debug("Session set to permanent.")
-
-
-# Utility Functions
-def is_logged_in():
-    """Check if the user is logged in."""
-    logged_in = "user" in session
-    app.logger.debug(f"User logged in: {logged_in}")
-    return logged_in
-
-
-def redirect_to_login():
-    """Redirect to the login page if the user is not logged in."""
-    if not is_logged_in():
-        app.logger.warning("Unauthorized access attempt. Redirecting to login.")
-        return redirect(url_for("login"))
-
-
-@app.route("/")
-def home():
-    """Redirect to the first question after initializing quiz state."""
-    if not is_logged_in():
-        return redirect_to_login()
-    app.logger.info("Accessed home route.")
-    session["correct_answers"] = session.get("correct_answers", 0)
-    session["answered_questions"] = session.get("answered_questions", 0)
-    if "quiz_indices" not in session:
-        session["quiz_indices"] = random.sample(range(len(quiz)), len(quiz))
-        app.logger.debug("Initialized quiz state for session.")
-    return redirect(url_for("question", qid=0))
+    if not APP_PASSWORD or session.get("authenticated"):
+        return None
+    if request.endpoint in ("login", "static"):
+        return None
+    return redirect(url_for("login"))
 
 
 @app.route("/login", methods=["GET", "POST"])
-@limiter.limit("10 per minute")
+@limiter.limit("10 per minute", methods=["POST"])
 def login():
-    """Handle user login."""
+    if not APP_PASSWORD:
+        return redirect(url_for("question"))
     if request.method == "POST":
-        email = request.form.get("email")
-        password = request.form.get("password")
-        app.logger.info(f"Login attempt for email: {email}")
-        try:
-            if validate_user(email, password):
-                session["user"] = email
-                app.logger.info(f"User logged in successfully: {email}")
-                return redirect(url_for("home"))
-            app.logger.warning(f"Invalid login attempt for email: {email}")
-            flash("Invalid email or password. Please try again.", "danger")
-        except Exception as e:
-            app.logger.error(f"Login error for email {email}: {e}")
-            flash("An error occurred during login. Please try again.", "danger")
+        password = request.form.get("password", "")
+        if hmac.compare_digest(password.encode(), APP_PASSWORD.encode()):
+            session["authenticated"] = True
+            return redirect(url_for("question"))
+        flash("Wrong password.")
     return render_template("login.html")
-
-
-@app.route("/register", methods=["GET", "POST"])
-def register():
-    """Handle user registration."""
-    if request.method == "POST":
-        email = request.form.get("email")
-        password = request.form.get("password")
-        confirm_password = request.form.get("confirm_password")
-        app.logger.info(f"Registration attempt for email: {email}")
-        try:
-            if not email or not password or not confirm_password:
-                app.logger.warning("Registration failed: Missing fields.")
-                flash("All fields are required. Please try again.", "danger")
-                return redirect(url_for("register"))
-            if password != confirm_password:
-                app.logger.warning("Registration failed: Passwords do not match.")
-                flash("Passwords do not match. Please try again.", "danger")
-                return redirect(url_for("register"))
-            if get_user_by_email(email):
-                app.logger.warning(
-                    f"Registration failed: Email already registered ({email})."
-                )
-                flash("Email already registered. Please log in.", "danger")
-                return redirect(url_for("login"))
-
-            create_user(email, password)
-            app.logger.info(f"User registered successfully: {email}")
-            flash("Registration successful! You can now log in.", "success")
-            return redirect(url_for("login"))
-        except Exception as e:
-            app.logger.error(f"Registration error for email {email}: {e}")
-            flash("An error occurred during registration. Please try again.", "danger")
-    return render_template("register.html")
-
-
-@app.route("/question/<int:qid>")
-def question(qid):
-    """Display the quiz question."""
-    if not is_logged_in():
-        return redirect_to_login()
-
-    # Retrieve the quiz indices from the session
-    quiz_indices = session.get("quiz_indices", [])
-    if not (0 <= qid < len(quiz_indices)):
-        # Redirect to the finish page if the question ID is invalid
-        return redirect(url_for("finish"))
-
-    question_index = quiz_indices[qid]
-    current_question = quiz[question_index]
-
-    # Log debugging information
-    app.logger.debug(f"Rendering question {qid}: {current_question}")
-
-    # Render the quiz question
-    return render_template(
-        "quiz.html",
-        quiz=current_question,
-        qid=qid,  # Ensure qid is passed to the template
-        total=len(quiz_indices),
-        correct=session.get("correct_answers", 0),
-        question_number=qid + 1,
-        question_id=question_index,
-    )
-
-@app.route("/submit/<int:qid>", methods=["POST"])
-def submit(qid):
-    """Handle the answer submission."""
-    if not is_logged_in():
-        return redirect_to_login()
-
-    # Retrieve the quiz indices from the session
-    quiz_indices = session.get("quiz_indices", [])
-    if not (0 <= qid < len(quiz_indices)):
-        # Redirect to the finish page if the question ID is invalid
-        return redirect(url_for("finish"))
-
-    question_index = quiz_indices[qid]
-    current_question = quiz[question_index]
-
-    # Retrieve the user's answer
-    user_answer = request.form.get("answer")
-    if not user_answer:
-        flash("No answer selected. Please try again.", "warning")
-        return redirect(url_for("question", qid=qid))
-
-    # Update session data
-    session["answered_questions"] += 1
-    if user_answer == current_question["answer"]:
-        session["correct_answers"] += 1
-
-    # Render the result
-    user_answer_text = current_question["options"].get(user_answer, "No answer selected")
-    correct_answer_text = current_question["options"][current_question["answer"]]
-    return render_template(
-        "result.html",
-        correct=(user_answer == current_question["answer"]),
-        quiz=current_question,
-        user_answer=user_answer,
-        user_answer_text=user_answer_text,
-        correct_answer_text=correct_answer_text,
-        next_qid=qid + 1,
-        is_last=(qid + 1 >= len(quiz_indices)),
-        correct_count=session["correct_answers"],
-        total=len(quiz_indices),
-    )
 
 
 @app.route("/logout")
 def logout():
-    """Handle user logout."""
-    user = session.pop("user", None)
-    app.logger.info(f"User logged out: {user}")
-    flash("You have been logged out successfully.", "success")
+    session.clear()
     return redirect(url_for("login"))
+
+
+def start_quiz():
+    session["order"] = random.sample(range(len(quiz)), len(quiz))
+    session["pos"] = 0
+    session["correct"] = 0
+    session.pop("perm", None)
+
+
+def current_question():
+    """Return (original index, question) at the current position, or None if finished."""
+    if "order" not in session:
+        start_quiz()
+    pos = session["pos"]
+    if pos >= len(session["order"]):
+        return None
+    idx = session["order"][pos]
+    return idx, quiz[idx]
+
+
+@app.route("/")
+def home():
+    return redirect(url_for("question"))
+
+
+@app.route("/restart")
+def restart():
+    start_quiz()
+    return redirect(url_for("question"))
+
+
+@app.route("/question")
+def question():
+    current = current_question()
+    if current is None:
+        return redirect(url_for("finish"))
+    idx, q = current
+    # Shuffle the options once per question; keep the order stable on reload.
+    perm = session.get("perm")
+    if not perm or perm[0] != session["pos"]:
+        keys = list(q["options"])
+        random.shuffle(keys)
+        perm = [session["pos"], keys]
+        session["perm"] = perm
+    options = [(LABELS[i], q["options"][key]) for i, key in enumerate(perm[1])]
+    return render_template(
+        "quiz.html",
+        q=q,
+        ref=idx + 1,
+        options=options,
+        pos=session["pos"],
+        number=session["pos"] + 1,
+        total=len(session["order"]),
+        correct=session["correct"],
+    )
+
+
+@app.route("/submit", methods=["POST"])
+def submit():
+    current = current_question()
+    if current is None:
+        return redirect(url_for("finish"))
+    # Ignore stale or repeated submissions (back button, refresh).
+    if request.form.get("pos") != str(session["pos"]) or "perm" not in session:
+        return redirect(url_for("question"))
+    idx, q = current
+    keys = session["perm"][1]
+    label = request.form.get("answer")
+    if label not in LABELS[: len(keys)]:
+        flash("Please select an answer.")
+        return redirect(url_for("question"))
+
+    chosen_key = keys[LABELS.index(label)]
+    is_correct = chosen_key == q["answer"]
+    correct_label = LABELS[keys.index(q["answer"])]
+
+    session["correct"] += int(is_correct)
+    session["pos"] += 1
+    session.pop("perm", None)
+
+    return render_template(
+        "result.html",
+        q=q,
+        is_correct=is_correct,
+        user_label=label,
+        user_text=q["options"][chosen_key],
+        correct_label=correct_label,
+        correct_text=q["options"][q["answer"]],
+        is_last=session["pos"] >= len(session["order"]),
+        correct=session["correct"],
+        answered=session["pos"],
+    )
 
 
 @app.route("/finish")
 def finish():
-    """Display the quiz completion summary."""
-    if not is_logged_in():
-        return redirect_to_login()
-    correct_answers = session.get("correct_answers", 0)
-    answered_questions = session.get("answered_questions", 0)
-    score_percentage = (
-        round((correct_answers / answered_questions) * 100, 0)
-        if answered_questions
-        else 0
-    )
-    app.logger.info(
-        f"Quiz finished. Score: {score_percentage}% ({correct_answers}/{answered_questions})"
-    )
-    return render_template(
-        "finish.html",
-        answered=answered_questions,
-        correct=correct_answers,
-        percentage=score_percentage,
-    )
+    if "order" not in session:
+        return redirect(url_for("question"))
+    answered = session["pos"]
+    correct = session["correct"]
+    percentage = round(correct / answered * 100) if answered else 0
+    return render_template("finish.html", answered=answered, correct=correct, percentage=percentage)
 
 
-# Run Application
 if __name__ == "__main__":
-    # Initialize the database
-    initialize_db(app)
-    app.logger.info("Starting the Flask application.")
-    app.run(debug=True)
+    app.run(debug=os.environ.get("FLASK_DEBUG") == "1")

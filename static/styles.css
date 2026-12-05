@@ -77,3 +77,12 @@ footer {
     margin-top: 20px;
     color: #7a8ca9; /* Soft grayish-blue for footer text */
 }
+
+.error {
+    color: #b3261e;
+}
+
+.ref {
+    font-size: 12px;
+    color: #7a8ca9;
+}
