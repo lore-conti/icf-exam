@@ -1,7 +1,7 @@
 """ICF ACC exam practice questions.
 
-Answers and sources checked against the ICF Code of Ethics (2020) and the
-2019 ICF Core Competencies, the versions the ACC Exam tests. See REVIEW.md.
+Answers and sources checked against the ICF Code of Ethics (2020), the ICF Ethics
+FAQs, the ICF Core Values and the 2019 ICF Core Competencies. See REVIEW.md.
 """
 
 quiz = [
@@ -58,7 +58,7 @@ quiz = [
             "D": "If the client requests frequent rescheduling of sessions.",
         },
         "answer": "B",
-        "explanation": "Coaches must recognize when issues impede progress and refer clients to other professionals if psychological issues arise. Source: ICF Code of Ethics, Standard 8; Core Competency 1.7.",
+        "explanation": "When psychological issues block progress, the coach changes the relationship or recommends another professional. If the client also wants to keep coaching alongside therapy, ICF's FAQs say that is possible. Source: ICF Code of Ethics, Standard 8; Core Competency 1.7; ICF Ethics FAQs.",
     },
     {
         "question": "A client repeatedly becomes emotional and unfocused during sessions. How should a coach proceed?",
@@ -124,7 +124,7 @@ quiz = [
             "D": "Advise the client to move past these events on their own.",
         },
         "answer": "B",
-        "explanation": "Coaching focuses on present and future goals, while therapy addresses unresolved issues from the past. Coaches should refer clients needing deeper exploration of past issues. Source: Core Competencies 1.6 and 1.7; ICF guidance on referring a client to therapy.",
+        "explanation": "Coaching focuses on present and future goals, while therapy addresses unresolved issues from the past. Coaches should refer clients needing deeper exploration of past issues. Source: ICF Code of Ethics, Standard 23; Core Competencies 1.6 and 1.7; ICF guidance on referring a client to therapy; ICF Ethics FAQs.",
     },
     {
         "question": "When a coach works with both a client and their sponsor, what is essential to clarify in the coaching agreement?",
@@ -355,7 +355,7 @@ quiz = [
             "D": "Ignore the tardiness to maintain rapport",
         },
         "answer": "A",
-        "explanation": "Exploring the client's behavior can help address underlying challenges and reinforce the value of accountability in coaching. Source: Core Competencies 6.6 and 3.3.",
+        "explanation": "Exploring the client's behavior can help address underlying challenges and reinforce the value of accountability in coaching. Source: ICF Code of Ethics, Standard 2; Core Competencies 6.6 and 3.3; ICF Ethics FAQs.",
     },
     {
         "question": "When is it most appropriate for a coach to share their personal experience with a client?",
@@ -795,7 +795,7 @@ quiz = [
             "D": "Engaging in continued professional development",
         },
         "answer": "B",
-        "explanation": "Coaches must accurately identify their qualifications, level of competency, experience and ICF Credentials. Source: ICF Code of Ethics, Standard 20.",
+        "explanation": "Coaches must accurately identify their qualifications, level of competency, experience and ICF Credentials. Source: ICF Code of Ethics, Standards 20 and 14; ICF Ethics FAQs.",
     },
     {
         "question": "When is it appropriate for a coach to break confidentiality?",
@@ -1741,7 +1741,7 @@ quiz = [
             "D": "Asking for feedback after each session",
         },
         "answer": "B",
-        "explanation": "Coaching a family member or someone with whom there is a close personal relationship can create a conflict of interest. Without a clear, formal agreement, this practice risks undermining objectivity and professionalism. Source: ICF Code of Ethics, Standards 2 and 10.",
+        "explanation": "Coaching a family member or someone with whom there is a close personal relationship can create a conflict of interest. Without a clear, formal agreement, this practice risks undermining objectivity and professionalism. Source: ICF Code of Ethics, Standards 2 and 10; ICF Ethics FAQs.",
     },
     {
         "question": "How should a coach respond if a client begins discussing issues that seem to require therapeutic intervention?",
@@ -1870,10 +1870,10 @@ quiz = [
             "A": "Gently redirect the conversation to focus on future goals",
             "B": "End the session and suggest the client seek therapy instead",
             "C": "Explore the trauma in depth to help the client overcome it",
-            "D": "Refer the client to a mental health professional",
+            "D": "Refer to a mental health professional; keep coaching if it helps",
         },
         "answer": "D",
-        "explanation": "Coaching is not a substitute for therapy. Coaches should refer clients needing mental health support and may continue coaching if it aligns with the client's goals. Source: Core Competency 1.7; ICF guidance on referring a client to therapy.",
+        "explanation": "Coaching is not a substitute for therapy. ICF's FAQs add that coaching can continue alongside therapy if the client wants it and sees value in it. Source: ICF Code of Ethics, Standard 8; Core Competency 1.7; ICF guidance on referring a client to therapy; ICF Ethics FAQs.",
     },
     {
         "question": "Which statement best defines the boundary between coaching and consulting?",
@@ -2533,6 +2533,259 @@ quiz = [
             "D": "Terminate the coaching agreement immediately.",
         },
         "answer": "B",
-        "explanation": "Addressing the issue respectfully and collaboratively aligns with ethical standards. Source: Core Competencies 3.3 and 6.6.",
+        "explanation": "Coaches can't charge for missed sessions unless the agreement says so; they can re-contract. Exploring the pattern with the client is the coaching response. Source: ICF Code of Ethics, Standard 2; Core Competencies 3.3 and 6.6; ICF Ethics FAQs.",
+    },
+    {
+        "question": "What are the four ICF Core Values on which the Code of Ethics is based?",
+        "options": {
+            "A": "Professionalism, Collaboration, Humanity and Equity",
+            "B": "Integrity, Respect, Excellence and Trust in all relationships",
+            "C": "Professionalism, Confidentiality, Partnership and Growth",
+            "D": "Humanity, Diversity, Accountability and Competence",
+        },
+        "answer": "A",
+        "explanation": "The ICF Code of Ethics is based on four Core Values: Professionalism, Collaboration, Humanity and Equity. Source: ICF Core Values.",
+    },
+    {
+        "question": "'A commitment to develop social connection and community building' describes which ICF Core Value?",
+        "options": {
+            "A": "Professionalism",
+            "B": "Humanity",
+            "C": "Collaboration",
+            "D": "Equity",
+        },
+        "answer": "C",
+        "explanation": "Collaboration is the commitment to develop social connection and community building. Source: ICF Core Values.",
+    },
+    {
+        "question": "A coach works to notice conscious and unconscious bias in how they treat clients from different groups. Which Core Value does this reflect most directly?",
+        "options": {
+            "A": "Equity",
+            "B": "Collaboration",
+            "C": "Professionalism",
+            "D": "Humanity",
+        },
+        "answer": "A",
+        "explanation": "Equity includes bringing awareness to systemic patterns of conscious and unconscious bias in oneself and others. Source: ICF Core Values.",
+    },
+    {
+        "question": "A coach openly owns a mistake they made in a session and learns from it. Which Core Value does this reflect most directly?",
+        "options": {
+            "A": "Equity",
+            "B": "Humanity",
+            "C": "Collaboration",
+            "D": "Professionalism",
+        },
+        "answer": "B",
+        "explanation": "Humanity includes being willing to acknowledge and own one's mistakes, and accepting responsibility for one's actions. Source: ICF Core Values.",
+    },
+    {
+        "question": "How do the ICF Core Values relate to the ethical principles?",
+        "options": {
+            "A": "The principles describe actions that flow from the values and are aspirational",
+            "B": "The principles are enforceable rules; the values are optional guidance",
+            "C": "The values apply only to credential-holders, the principles to all members",
+            "D": "The values replace the detailed ethical standards for very experienced coaches",
+        },
+        "answer": "A",
+        "explanation": "The actions that flow from the Core Values are the Ethical Principles. All of them are aspirational and help interpret the values. Source: ICF Core Values.",
+    },
+    {
+        "question": "A client keeps cancelling at the last minute. The coaching agreement says nothing about missed sessions. May the coach bill for them?",
+        "options": {
+            "A": "Yes, because the coach reserved the time for the client",
+            "B": "No, the coach honors the agreement but may re-contract",
+            "C": "Yes, if the coach informs the client in writing first",
+            "D": "Only if the sponsor approves the extra invoice",
+        },
+        "answer": "B",
+        "explanation": "Without a clause on missed sessions, the coach honors the original agreement and may not charge for them. The coach can propose a new agreement. Source: ICF Code of Ethics, Standard 2; ICF Ethics FAQs.",
+    },
+    {
+        "question": "Does a coach need a coaching agreement with a pro bono client?",
+        "options": {
+            "A": "No, agreements are only needed when fees are involved",
+            "B": "Only if the client asks for one in writing, for their own records",
+            "C": "Yes, responsibilities and expectations still need defining",
+            "D": "No, a verbal understanding is enough without payment",
+        },
+        "answer": "C",
+        "explanation": "An agreement covers more than fees. Responsibilities and expectations must be clear for any professional coaching relationship. Source: ICF Code of Ethics, Standard 2; ICF Ethics FAQs.",
+    },
+    {
+        "question": "While a sponsored client is on leave, the coach raises their rates. The original contract is still valid. What should the coach do when coaching resumes?",
+        "options": {
+            "A": "Honor the original rate, and open negotiations for a new agreement",
+            "B": "Invoice the sponsor at the new rate, since the coach's rates have now changed",
+            "C": "Charge the new rate and explain the change to the client only",
+            "D": "Pause the coaching until the sponsor accepts the new rate",
+        },
+        "answer": "A",
+        "explanation": "A valid agreement is honored. The coach may open negotiations on a new one. Source: ICF Code of Ethics, Standard 2; ICF Ethics FAQs.",
+    },
+    {
+        "question": "A coach is coaching a 12-year-old. The child's father calls to ask, in general terms, how it is going. What may the coach say?",
+        "options": {
+            "A": "General impressions only, as long as no session details are shared",
+            "B": "Anything, because the father is the child's legal guardian",
+            "C": "Only what the client agreed to, or the signed contract allows",
+            "D": "Nothing at all, even if the contract allows it",
+        },
+        "answer": "C",
+        "explanation": "The coach shares information only if the client agrees or the contract signed by all parties already allows it. For minors, the contract should include the sponsor. Source: ICF Code of Ethics, Standard 4; ICF Ethics FAQs.",
+    },
+    {
+        "question": "A prospective client asks for references. May the coach put them in touch with former clients?",
+        "options": {
+            "A": "Yes, former clients are no longer under confidentiality",
+            "B": "Yes, but only with the former client's specific permission",
+            "C": "Yes, if the coach shares only first names and company names",
+            "D": "No, references are never allowed under the ICF Code of Ethics",
+        },
+        "answer": "B",
+        "explanation": "Former clients can act as references only with their specific permission. Source: ICF Code of Ethics, Standard 3; ICF Ethics FAQs.",
+    },
+    {
+        "question": "A coach keeps their appointment calendar, with client names, open on the reception desk. Is this acceptable?",
+        "options": {
+            "A": "Yes, if the reception staff are bound by confidentiality",
+            "B": "Yes, appointment times are not confidential information",
+            "C": "No, anyone walking by can read the clients' names",
+            "D": "Yes, as long as only first names are written down",
+        },
+        "answer": "C",
+        "explanation": "Client names visible to passers-by break confidentiality. Source: ICF Code of Ethics, Standard 3; ICF Ethics FAQs.",
+    },
+    {
+        "question": "How long does the ICF Code of Ethics require coaches to keep client records?",
+        "options": {
+            "A": "Seven years after the end of the coaching relationship",
+            "B": "Until the client's ICF credential, if any, is renewed",
+            "C": "There is no ICF rule; coaches follow local laws",
+            "D": "Records must be destroyed after the final session",
+        },
+        "answer": "C",
+        "explanation": "ICF has no guideline on how long to keep records. Coaches follow local and national law, and store and dispose of records securely. Source: ICF Code of Ethics, Standard 7; ICF Ethics FAQs.",
+    },
+    {
+        "question": "Is it acceptable for a coach to give clients a brief hug at the end of sessions?",
+        "options": {
+            "A": "Yes, a brief hug is a normal sign of rapport in coaching",
+            "B": "Only if the client initiates; the coach may choose to reciprocate",
+            "C": "Yes, if the coach has asked once at the start of the relationship",
+            "D": "Never, physical contact always breaches the Code",
+        },
+        "answer": "B",
+        "explanation": "Coaches set culturally appropriate physical boundaries. If the client initiates a hug the coach may reciprocate or not, but the coach does not initiate it. Source: ICF Code of Ethics, Standard 23; ICF Ethics FAQs.",
+    },
+    {
+        "question": "A coach knows a lot about nutrition from personal experience. The client's goal is to learn more about nutrition. What is most appropriate?",
+        "options": {
+            "A": "Share what the coach knows, since it serves the client's goal",
+            "B": "Run a short nutrition session outside the coaching agreement",
+            "C": "Encourage the client to find a qualified expert or resources",
+            "D": "Avoid the topic because it is outside the coaching agreement",
+        },
+        "answer": "C",
+        "explanation": "Rather than giving information outside their training, the coach encourages the client to find a trained expert, books or other resources. Source: ICF Code of Ethics, Standard 23; ICF Ethics FAQs.",
+    },
+    {
+        "question": "A client asks the coach out on a date, and the coach would like to accept. What does the Code of Ethics require?",
+        "options": {
+            "A": "The coaching can continue as long as both keep the sessions strictly professional",
+            "B": "The coach must first get the sponsor's agreement",
+            "C": "If the coach agrees to date the client, the coaching must end",
+            "D": "The coach discloses it to ICF and continues coaching",
+        },
+        "answer": "C",
+        "explanation": "Coaches do not engage romantically with clients. A new level of intimacy may not start during coaching, so the coaching relationship must end. Source: ICF Code of Ethics, Standard 24; ICF Ethics FAQs.",
+    },
+    {
+        "question": "An internal coach is also a manager who has input into a team member's performance evaluation. Should they take that person on as a coaching client?",
+        "options": {
+            "A": "Yes, if the person's HR department approves the arrangement",
+            "B": "Probably not, it is a conflict; coaching skills can still be used",
+            "C": "Yes, managers make the best coaches for their own team members",
+            "D": "Yes, as long as coaching sessions are kept fully separate from evaluations",
+        },
+        "answer": "B",
+        "explanation": "Evaluating the person is a conflict of interest that can inhibit openness and trust. The manager can still use coaching skills such as active listening and powerful questions. Source: ICF Code of Ethics, Standard 18; ICF Ethics FAQs.",
+    },
+    {
+        "question": "A coach runs a multi-level marketing business on the side. What is the main ethical risk of selling its products to coaching clients?",
+        "options": {
+            "A": "There is none, as long as the prices are fair and disclosed",
+            "B": "Clients may feel undue pressure, which can impair the coaching",
+            "C": "It is only a risk if the coach earns more than the coaching fee",
+            "D": "There is none if the products relate to the coaching goals",
+        },
+        "answer": "B",
+        "explanation": "Selling other products to clients can impair the coaching relationship because clients may feel pressure to buy. Source: ICF Code of Ethics, Standard 12; ICF Ethics FAQs.",
+    },
+    {
+        "question": "After referring a client to a realtor, a coach unexpectedly receives a gift from the realtor. Must the coach tell the client?",
+        "options": {
+            "A": "Yes, any benefit linked to a referral must always be disclosed to the client",
+            "B": "Yes, and the coach must also return the gift to the realtor",
+            "C": "No, if the gift was not anticipated and came after the referral",
+            "D": "Only if the gift is worth more than a single coaching session",
+        },
+        "answer": "C",
+        "explanation": "Coaches disclose compensation they may receive for referrals. A gift that was not anticipated and arrives after the referral needs no disclosure. Source: ICF Code of Ethics, Standard 12; ICF Ethics FAQs.",
+    },
+    {
+        "question": "An ICF Member who holds no ICF credential does no continuing education this year. Is this a breach of the Code of Ethics?",
+        "options": {
+            "A": "Yes, all members must complete education every year",
+            "B": "No, though credential-holders need it to renew",
+            "C": "Yes, if the member coaches paying clients",
+            "D": "No, continuing education is never expected",
+        },
+        "answer": "B",
+        "explanation": "For members it is not a Code violation, though ICF encourages it. Credential-holders commit to continuing education and need it to renew their credential. Source: ICF Code of Ethics, Standard 16; ICF Ethics FAQs.",
+    },
+    {
+        "question": "A client is disappointed not to have reached their desired results by the end of coaching. Whose responsibility were the results?",
+        "options": {
+            "A": "The coach's, since results are what the client paid for",
+            "B": "The sponsor's, because the sponsor set the expectations",
+            "C": "The client's; the coach supports them in getting there",
+            "D": "Shared equally between the coach, client and sponsor",
+        },
+        "answer": "C",
+        "explanation": "Getting results is the client's responsibility. The coach supports them, and explains this at the start and as needed. Source: ICF Code of Ethics, Standard 22; ICF Ethics FAQs.",
+    },
+    {
+        "question": "A client paid upfront for 10 sessions and wants to stop after 6, asking for a refund. The agreement says nothing about this. What should the coach do?",
+        "options": {
+            "A": "Refuse any refund, as the client chose to stop early",
+            "B": "Discuss it, and consider refunding beyond services rendered",
+            "C": "Refund everything immediately to protect the coach's reputation",
+            "D": "Ask the client to finish the sessions before discussing it",
+        },
+        "answer": "B",
+        "explanation": "Clients may end coaching at any point under the agreement. Where it is silent, the coach discusses it, may ask to be paid for services rendered, and should consider refunding the rest. Source: ICF Code of Ethics, Standard 9; ICF Ethics FAQs.",
+    },
+    {
+        "question": "A coach's assistant signed an agreement to follow the ICF Code of Ethics, then breaches confidentiality. Who is responsible under the Code?",
+        "options": {
+            "A": "The assistant alone, because they signed the agreement",
+            "B": "Neither, since the assistant is not an ICF member",
+            "C": "The coach",
+            "D": "The client, for sharing information with the assistant",
+        },
+        "answer": "C",
+        "explanation": "Coaches require support personnel to follow the Code, and the coach is responsible for a violation by their assistant. Source: ICF Code of Ethics, Standard 15; ICF Ethics FAQs.",
+    },
+    {
+        "question": "A coach holds a master's degree in communication. How should it appear on their coaching website?",
+        "options": {
+            "A": "As 'master's degree', which is accurate as it stands",
+            "B": "Not at all, since only coaching credentials may be listed",
+            "C": "With its field stated, so it doesn't look like a coaching degree",
+            "D": "As 'master's in coaching and communication' to show its relevance to coaching",
+        },
+        "answer": "C",
+        "explanation": "Statements must be true and accurate. Naming the field avoids implying a degree in coaching. Source: ICF Code of Ethics, Standard 21; ICF Ethics FAQs.",
     },
 ]

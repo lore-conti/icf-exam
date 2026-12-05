@@ -9,8 +9,9 @@ A simple web-based quiz application using Python and Flask to help preparation f
 - Optional shared password; no database, quiz progress is kept in the signed session cookie
 
 ## Questions source
-230 questions, written with AI help and reviewed against the official ICF documents that the ACC Exam tests:
-- ICF Code of Ethics (2020 version), Ethical Standards 1-28
+253 questions, written with AI help and reviewed against the official ICF documents that the ACC Exam tests:
+- ICF Code of Ethics (2020 version), Ethical Standards 1-28, and the ICF Ethics FAQs
+- ICF Core Values
 - 2019 ICF Core Competencies and their markers
 - ICF definition of coaching and ICF guidance on referring a client to therapy
 

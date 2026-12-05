@@ -6,6 +6,8 @@ All 230 questions were checked against the official ICF documents that the ACC E
 - **2019 ICF Core Competencies**, competencies 1-8 and their numbered markers (for example 7.10)
 - **ICF definition of coaching**
 - ICF guidance on referring a client to therapy, for the referral questions
+- **ICF Ethics FAQs**, ICF's worked answers to practical cases under each of the 28 standards
+- **ICF Core Values** (rev. 2022)
 
 ICF published a new Code of Ethics (in force 1 April 2025) and updated Core Competencies (September 2025). The ACC Exam still tests the 2020 Code and 2019 competencies; the new PCC-MCC Exam uses the 2025 versions. If the ACC Exam moves to the 2025 documents, the Code citations need renumbering (the 2025 Code groups standards into sections 1.x to 5.x).
 
@@ -21,9 +23,18 @@ ICF published a new Code of Ethics (in force 1 April 2025) and updated Core Comp
 
 Every explanation now ends with a precise source, for example `Source: ICF Code of Ethics, Standard 12` or `Source: Core Competencies 5.6`. Before, most cited a whole competency, a Code section, or repeated the same reference twice.
 
-**Length giveaway.** The correct option was the longest in 161 of 230 questions (70%). After rewording options in 148 questions it is the longest in 39 (17%), below the 25% you'd expect by chance, and never by more than 10%.
+**Length giveaway.** The correct option was the longest in 161 of 230 questions (70%). After rewording options in 148 questions it is the longest in 40 of 253 (16%), below the 25% you'd expect by chance, and never by more than 10%.
 
 **Answer letters.** The app shuffles options on every question, so the letter of the answer in `quiz_data.py` no longer matters.
+
+## New questions (#231 to #253)
+
+The bank had no questions on the ICF Core Values and missed most of the cases ICF answers in its Ethics FAQs. 23 questions were added:
+
+- **Core Values (#231 to #235):** the four values, what each one covers, and how the ethical principles relate to them.
+- **Ethics FAQs (#236 to #253):** billing for missed sessions without a clause (Standard 2), agreements for pro bono clients, honoring rates during a valid contract, what a minor's parent may be told (Standard 4), former clients as references and visible appointment calendars (Standard 3), record retention (Standard 7), hugs and sharing non-coaching expertise (Standard 23), dating a client (Standard 24), managers coaching people they evaluate (Standard 18), selling other products and unexpected referral gifts (Standard 12), continuing education (Standard 16), who owns the results (Standard 22), refunds when a client stops early (Standard 9), responsibility for an assistant's breach (Standard 15), and how to list a non-coaching degree (Standard 21).
+
+The FAQs also confirmed or refined existing answers: coaching can continue alongside therapy if the client sees value (#5, #170), coaches can't charge for missed sessions unless the agreement says so (#32, #230), past-focused work goes to another professional (#11), and family members can be coached if the agreement says so (#158).
 
 ## Question by question
 
